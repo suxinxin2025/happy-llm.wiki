@@ -1,11 +1,11 @@
-### ###神经网络的核心构架
+### ****神经网络的核心构架****
 前馈神经网络（Feedforward Neural Network，FNN），即每一层的神经元都和上下两层的每一个神经元完全连接。
 卷积神经网络（Convolutional Neural Network，CNN），即训练参数量远小于前馈神经网络的卷积层来进行特征提取和学习。
 循环神经网络（Recurrent Neural Network，RNN），能够使用历史信息作为输入、包含环和自重复的网络。
 
  RNN 及 LSTM 的缺点：1，难以实现并行计算。2，难以捕获长距离依赖。
 
-###**注意力机制（Attention）**———— 从很多信息中，挑出与当前任务最相关的部分，给予更高的关注（权重）。
+### **注意力机制（Attention）**———— 从很多信息中，挑出与当前任务最相关的部分，给予更高的关注（权重）。
 ![image](https://github.com/user-attachments/assets/97d95b8d-80dd-4316-91a1-940554bb59a0)
 ![image](https://github.com/user-attachments/assets/97d95b8d-80dd-4316-91a1-940554bb59a0)
 
