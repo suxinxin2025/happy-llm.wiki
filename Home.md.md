@@ -1,4 +1,4 @@
-###神经网络的核心构架
+### ###神经网络的核心构架
 前馈神经网络（Feedforward Neural Network，FNN），即每一层的神经元都和上下两层的每一个神经元完全连接。
 卷积神经网络（Convolutional Neural Network，CNN），即训练参数量远小于前馈神经网络的卷积层来进行特征提取和学习。
 循环神经网络（Recurrent Neural Network，RNN），能够使用历史信息作为输入、包含环和自重复的网络。
@@ -30,5 +30,5 @@
 张量，向量以及标量的区别：（张量的维度指的是n维里面最后一维的大小）
 ![image](https://github.com/user-attachments/assets/085b8966-2d7f-4ab7-a6b5-175fe44f38db)
 
-##测试
+
 
