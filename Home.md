@@ -26,3 +26,8 @@
 ![image](https://github.com/user-attachments/assets/0d40bbb3-1571-4f3b-ae21-36737951935a)
 
 尖锐问题：那个缩放因子它只是一个常数，为什么非要是根号下的缩放因子？
+
+张量，向量以及标量的区别：（张量的维度指的是n维里面最后一维的大小）
+![image](https://github.com/user-attachments/assets/085b8966-2d7f-4ab7-a6b5-175fe44f38db)
+
+
