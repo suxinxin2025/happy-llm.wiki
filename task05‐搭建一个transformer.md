@@ -21,3 +21,53 @@
 pos：句子中词的“序号”，0~(词数-1)，跟词数有关
 i：位置编码向量中每对维度的索引，跟维度数有关，范围是从0开始，最大到 (d_model/2)-1
 
+'''
+13.
+register_buffer(name, tensor) # 是 PyTorch 提供的一种方法，将一个张量注册为模型的一部分，但这个张量不是参数（不会被训练/优化）。
+
+14.
+torch.arange(0, args.block_size) # 功能是生成一个一维张量。
+torch.arange(0, args.n_embd, 2) # 生成从 0 开始，到 args.n_embd - 1 结束，步长为 2 的序列。
+
+15.
+unsqueeze(1) # 功能：在指定维度上“增加”一个维度，类似于“变成矩阵”。
+pe = pe.unsqueeze(0) # 功能：给 pe 张量最前面加一维；变成 [1, block_size, n_embd] 形状。
+例子：
+原始 position： position = torch.arange(0, 4)  # tensor([0, 1, 2, 3])  一维张量，形状是 [4]
+执行 unsqueeze(1)：position = position.unsqueeze(1)
+结果：
+tensor([[0],
+        [1],
+        [2],
+        [3]])
+新形状是 [4, 1]，变成了二维列向量。
+
+16.
+math.log(x) ：默认是自然对数，底数是 e；
+
+torch.log(x) ：也是自然对数，底数是 e；
+
+如果你要以10为底，得用专门的函数，比如 math.log10(x)。
+
+torch.exp(torch.tensor(1.0)) → e^1 ≈ 2.71828
+torch.exp(torch.tensor(0.0)) → e^0 = 1
+torch.exp(torch.tensor(2.0)) → e^2 ≈ 7.38906
+
+17.
+self.register_buffer("pe", pe) 是啥？
+功能：
+把 pe 注册为当前模块的buffer；
+
+意思是：
+
+它是模型的一部分；
+
+但它不是可训练参数（不会被 optimizer 更新）；
+
+它会跟随 model.to()、model.eval() 这些操作一起移动和切换模式；
+
+它会被保存到 .pth 文件里。
+
+18.
+.requires_grad_(False)  # 禁止求梯度
+```
