@@ -60,7 +60,7 @@ RoBERTa = BERT 架构不变，训练策略下猛料
 ![image](https://github.com/user-attachments/assets/4113972a-f777-405c-9c83-5b39cdbea166)
 
 ##### ALBERT（参数少，效果好）
-** 参数优化方法**
+**参数优化方法**
 ① Embedding 分解
 传统BERT：Embedding输出维度=隐藏层维度，很浪费
 ALBERT：
@@ -80,7 +80,7 @@ ALBERT（xlarge版本）
 效果还超过了340M参数的BERT
 
 
-** SOP（句子顺序预测）替代NSP**
+**SOP（句子顺序预测）替代NSP**
 NSP太简单，模型容易猜
 SOP：
 正例：正常句子顺序
@@ -89,6 +89,3 @@ SOP：
 实验证明，SOP优于NSP
 
 ![image](https://github.com/user-attachments/assets/cee48f53-22e5-4a9e-a0ae-a6ef80841e88)
-
-**1**
-** 1 **
