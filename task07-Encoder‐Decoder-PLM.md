@@ -7,7 +7,7 @@
 ![image](https://github.com/user-attachments/assets/bf511ae5-7389-46cd-bf90-be661c78281d)
 ![image](https://github.com/user-attachments/assets/db42a4c6-e2b3-4ed3-bec6-c0cabee48750)
 
-####T5的大一统思想 = 把所有NLP任务都“格式统一 + 模型统一 + 接口统一”，从而大幅简化模型架构、训练流程和应用部署。
+#### T5的大一统思想 = 把所有NLP任务都“格式统一 + 模型统一 + 接口统一”，从而大幅简化模型架构、训练流程和应用部署。
 1️⃣ 统一任务格式：All NLP tasks → Text-to-Text
 以前的 NLP 任务种类繁多，每种任务都需要一个特定的输入/输出结构：
 
